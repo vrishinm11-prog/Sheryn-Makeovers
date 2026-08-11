@@ -5,7 +5,7 @@
     <style>
         body{
             font-family: Arial, sans-serif;
-            background:#f4f4f4;
+            background:#2b1a1a;
             display:flex;
             justify-content:center;
             align-items:center;
@@ -15,13 +15,19 @@
         .login-box{
             background:white;
             padding:30px;
-            border-radius:10px;
+            border-radius:50px;
             width:300px;
             box-shadow:0 0 10px rgba(0,0,0,.2);
         }
 
         h2{
             text-align:center;
+        }
+
+        h1{
+            color: rgb(37, 154, 201);
+            text-align: center;
+            font-size: 50px;
         }
 
         input{
@@ -48,10 +54,11 @@
             color:red;
             text-align:center;
         }
+        
     </style>
 </head>
 <body>
-
+<h1>Sheryn Makeovers</h1>
 <div class="login-box">
     <h2>Login</h2>
 
@@ -65,7 +72,12 @@
         <input type="password" name="password" placeholder="Password" required>
 
         <button type="submit">Login</button>
+
+        <a href="/register">
+            Don't have an account?
+            </a>
     </form>
+
 </div>
 
 </body>
